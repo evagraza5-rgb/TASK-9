@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>July 2021 Calendar</title>
+
+  <style>
+    body {
+      font-family: Comic Sans MS, "Comic Sans";
+      text-align: center;
+      background-color: #f9f9f9;
+    }
+
+    
+    .calendar-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 20px;
+    }
+
+    .calendar-header h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 2px;
+      color: white;
+      outline: 2px solid rgb(0, 0, 0);
+      background-color: #F5D2D2;
+    }
+
+    .side-calendar {
+      width: 90px;
+      height: auto;
+      border: 1px solid #999;
+      cursor: pointer;
+    }
+
+    .calendar {
+      display: inline-block;
+      border: 2px solid #060003;
+      padding: 10px;
+      background-color: #F5D2D2;
+      margin-top: 20px;
+    }
+
+    .week {
+      display: flex;
+      justify-content: center;
+    }
+
+    .day {
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+      margin: 2px;
+      border: 1px solid #0a0a0a;
+    }
+
+    .sun {
+      background-color: #F8F7BA;
+    }
+
+    .sat {
+      background-color: #BDE3C3;
+    }
+
+    .empty {
+      background-color: #A3CCDA;
+    }
+  </style>
+</head>
+
+<body>
+
+  
+  <div class="calendar-header">
+    <a href="#">
+      <img src="june.png" alt="June 2021" class="side-calendar">
+    </a>
+    
+     <h1>JULY 2021</h1>
+    
+
+    <a href="#">
+      <img src="aug.png" alt="August 2021" class="side-calendar">
+    </a>
+  </div>
+
+  
+  <div class="calendar">
+
+    <div class="week">
+      <div class="day sun">Sun</div>
+      <div class="day">Mon</div>
+      <div class="day">Tue</div>
+      <div class="day">Wed</div>
+      <div class="day">Thu</div>
+      <div class="day">Fri</div>
+      <div class="day sat">Sat</div>
+    </div>
+
+    <div class="week">
+      <div class="day empty"></div>
+      <div class="day empty"></div>
+      <div class="day empty"></div>
+      <div class="day empty"></div>
+      <div class="day">1</div>
+      <div class="day">2</div>
+      <div class="day sat">3</div>
+    </div>
+
+    <div class="week">
+      <div class="day sun">4</div>
+      <div class="day">5</div>
+      <div class="day">6</div>
+      <div class="day">7</div>
+      <div class="day">8</div>
+      <div class="day">9</div>
+      <div class="day sat">10</div>
+    </div>
+
+    <div class="week">
+      <div class="day sun">11</div>
+      <div class="day">12</div>
+      <div class="day">13</div>
+      <div class="day">14</div>
+      <div class="day">15</div>
+      <div class="day">16</div>
+      <div class="day sat">17</div>
+    </div>
+
+    <div class="week">
+      <div class="day sun">18</div>
+      <div class="day">19</div>
+      <div class="day">20</div>
+      <div class="day">21</div>
+      <div class="day">22</div>
+      <div class="day">23</div>
+      <div class="day sat">24</div>
+    </div>
+
+    <div class="week">
+      <div class="day sun">25</div>
+      <div class="day">26</div>
+      <div class="day">27</div>
+      <div class="day">28</div>
+      <div class="day">29</div>
+      <div class="day">30</div>
+      <div class="day sat">31</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
